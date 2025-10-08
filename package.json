@@ -1,0 +1,12 @@
+{
+  "name": "prometeo_full_stack",
+  "version": "1.0.0",
+  "description": "Repositorio de todos los apuntes de full-stack",
+  "license": "MIT",
+  "author": "Nico Barroso",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
