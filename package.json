@@ -7,6 +7,9 @@
   "type": "commonjs",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "fs": "node fs&scripting/index.js",
+    "mongo": "node MongoDB",
+    "api": "node API-REST/index.js"
   }
 }

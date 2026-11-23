@@ -1,0 +1,22 @@
+# Dependencies and builds
+node_modules/
+build/
+dist/
+
+# Local env files (credentials)
+.env*
+!.env.example
+
+# OS / editors
+.DS_Store
+.idea/
+.vscode/
+
+# Heavy binaries
+*.pdf
+
+# Nested repo with its own remote (nico-barroso/api-rstv2)
+API-RSTV2/
+
+# Personal notes
+tareas.txt
